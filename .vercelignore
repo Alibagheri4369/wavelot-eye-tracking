@@ -3,3 +3,11 @@ node_modules
 *.log
 .env*
 !.env.example
+.vercel
+deploy.ps1
+auto-deploy.ps1
+fresh-deploy.ps1
+push-to-github.ps1
+bun.lock
+report.md
+*.ps1
